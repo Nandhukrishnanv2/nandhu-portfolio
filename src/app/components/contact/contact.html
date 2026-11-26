@@ -1,0 +1,178 @@
+
+<section class="section contact" id="contact">
+
+  <!-- Section Heading -->
+  <div class="section-heading">
+    <p>07 — GET IN TOUCH</p>
+    <h2>Let's Work Together</h2>
+    <span>
+      Have a project in mind or an opportunity?
+      Feel free to get in touch.
+    </span>
+  </div>
+
+  <div class="contact-grid">
+
+    <!-- Contact Details -->
+    <div class="contact-details">
+
+      <article>
+        <span>EMAIL</span>
+        <a href="mailto:nandhukrishnanv3@gmail.com">
+          nandhukrishnanv3@gmail.com
+        </a>
+      </article>
+
+      <article>
+        <span>PHONE</span>
+        <a href="tel:+919061145574">
+          +91 9061145574
+        </a>
+      </article>
+
+      <article>
+        <span>LINKEDIN</span>
+        <a
+          href="https://www.linkedin.com/in/nandhu-krishnan-904295333/"
+          target="_blank"
+          rel="noopener noreferrer">
+          LinkedIn Profile ↗
+        </a>
+      </article>
+
+      <article>
+        <span>GITHUB</span>
+        <a
+          href="https://github.com/Nandhukrishnanv2"
+          target="_blank"
+          rel="noopener noreferrer">
+          GitHub Profile ↗
+        </a>
+      </article>
+
+      <article>
+        <span>INSTAGRAM</span>
+        <a
+          href="https://www.instagram.com/_its_me__nandhu_?evlk=MTM4NWkxbTZ0ZzQxeQ=="
+          target="_blank"
+          rel="noopener noreferrer">
+          Instagram Profile ↗
+        </a>
+      </article>
+
+    </div>
+
+    <!-- Contact Form -->
+    <form
+      class="contact-form"
+      (ngSubmit)="sendEmail()"
+      novalidate>
+
+      <!-- Name and Email -->
+      <div class="form-row">
+
+        <label>
+          Name
+
+          <input
+            type="text"
+            name="name"
+            [(ngModel)]="form.name"
+            placeholder="Your name"
+            required>
+        </label>
+
+        <label>
+          Email
+
+          <input
+            type="email"
+            name="email"
+            [(ngModel)]="form.email"
+            placeholder="you@example.com"
+            required>
+        </label>
+
+      </div>
+
+      <!-- Name Validation -->
+      @if (submitted && !form.name.trim()) {
+        <p class="form-error">
+          Please enter your name.
+        </p>
+      }
+
+      <!-- Email Validation -->
+      @if (submitted && !form.email.trim()) {
+        <p class="form-error">
+          Please enter your email address.
+        </p>
+      }
+
+      @if (submitted && form.email.trim() && !isValidEmail(form.email)) {
+        <p class="form-error">
+          Please enter a valid email address.
+        </p>
+      }
+
+      <!-- Subject -->
+      <label>
+        Subject
+
+        <input
+          type="text"
+          name="subject"
+          [(ngModel)]="form.subject"
+          placeholder="What would you like to discuss?"
+          required>
+      </label>
+
+      @if (submitted && !form.subject.trim()) {
+        <p class="form-error">
+          Please enter a subject.
+        </p>
+      }
+
+      <!-- Message -->
+      <label>
+        Message
+
+        <textarea
+          name="message"
+          [(ngModel)]="form.message"
+          required
+          rows="5"
+          placeholder="Tell me about your project or opportunity">
+        </textarea>
+      </label>
+
+      @if (submitted && !form.message.trim()) {
+        <p class="form-error">
+          Please enter your message.
+        </p>
+      }
+
+      <!-- Submit Button -->
+      <button type="submit">
+        Prepare Email <span>→</span>
+      </button>
+
+      <!-- Success Message -->
+      @if (emailPrepared) {
+        <p class="form-success">
+          Your email application is opening with your message prepared.
+          Please review and send it.
+        </p>
+      }
+
+      <!-- Note -->
+      <p class="form-note">
+        This form opens your default email application.
+        Your message is not sent or stored by this website.
+      </p>
+
+    </form>
+
+  </div>
+
+</section>

@@ -1,0 +1,21 @@
+<header class="navbar" [class.scrolled]="scrolled">
+  <div class="nav-inner">
+    <a class="brand" href="#home" (click)="navigate('home')" aria-label="Go to home">
+      <span class="brand-mark">NK</span>
+      <span>NANDHU<span>.</span></span>
+    </a>
+
+    <button class="menu-toggle" type="button" (click)="toggleMenu()" [attr.aria-expanded]="menuOpen"
+      aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-links" [class.open]="menuOpen" aria-label="Primary navigation">
+      @for (item of ['home','about','skills','experience','projects','education','contact']; track item) {
+        <a [href]="'#' + item" [class.active]="activeSection === item" (click)="navigate(item)">
+          {{ item === 'education' ? 'Education' : item }}
+        </a>
+      }
+    </nav>
+  </div>
+</header>

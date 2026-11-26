@@ -1,1 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap');
+
 /* You can add global styles to this file, and also import other style files */
+
+:root {
+  --bg: #090b10;
+  --bg-soft: #0d1017;
+  --surface: #11151d;
+  --surface-2: #161b25;
+  --border: rgba(255, 255, 255, 0.09);
+  --text: #f7f8fc;
+  --muted: #a7adba;
+  --accent: #6c7cff;
+  --accent-2: #8b5cf6;
+  --accent-blue: #38bdf8;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+body {
+  margin: 0;
+  width: 100%;
+  max-width: 100%;
+  min-width: 320px;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at 85% 8%, rgba(108, 124, 255, 0.10), transparent 22rem),
+    radial-gradient(circle at 10% 45%, rgba(139, 92, 246, 0.06), transparent 24rem),
+    var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+button, input, textarea { font: inherit; }
+a { color: inherit; }
+img { display: block; max-width: 100%; }
+section { scroll-margin-top: 88px; }
+::selection { background: var(--accent); color: white; }
+
+main,
+main.main {
+  display: block !important;
+  flex-direction: column !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  overflow-x: clip;
+}
+
+app-root,
+app-navbar,
+app-home,
+app-about,
+app-skills,
+app-experience,
+app-projects,
+app-education,
+app-contact,
+app-footer {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+}

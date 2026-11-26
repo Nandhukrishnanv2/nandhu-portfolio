@@ -1,0 +1,38 @@
+<section class="section education" id="education">
+  <div class="section-heading">
+    <p>05 — LEARNING</p>
+    <h2>Education</h2>
+  </div>
+
+  <div class="education-grid">
+    @for (item of education; track item.degree) {
+      <article class="education-card">
+        <span class="level">{{ item.level }}</span>
+        <h3>{{ item.degree }}</h3>
+        <p>{{ item.school }}</p>
+        <div class="education-meta"><span>{{ item.period }}</span><strong>{{ item.score }}</strong></div>
+      </article>
+    }
+  </div>
+
+  <div class="certifications">
+    <div class="cert-heading">
+      <p>06 — ACHIEVEMENTS</p>
+      <h2>Certifications &amp; Learning</h2>
+    </div>
+    <div class="certificate-grid">
+      @for (certificate of certificates; track certificate.title) {
+        <article class="certificate-card">
+          <div class="certificate-preview">
+            <img [src]="certificate.image" [alt]="certificate.title + ' certificate'" onerror="this.style.display='none'; this.nextElementSibling?.classList.add('show')">
+            <div class="certificate-placeholder"><span>Certificate</span><small>{{ certificate.issuer }}</small></div>
+          </div>
+          <div>
+            <p>{{ certificate.issuer }}</p>
+            <h3>{{ certificate.title }}</h3>
+          </div>
+        </article>
+      }
+    </div>
+  </div>
+</section>

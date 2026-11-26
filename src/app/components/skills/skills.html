@@ -1,0 +1,23 @@
+<section class="section skills" id="skills">
+  <div class="section-heading">
+    <p>02 — WHAT I KNOW</p>
+    <h2>Technical Expertise</h2>
+    <span>Tools and technologies I use to build reliable applications</span>
+  </div>
+
+  <div class="skills-grid">
+    @for (group of groups; track group.title) {
+      <article class="skill-card">
+        <div class="skill-card-head">
+          <div class="skill-icon">{{ group.icon }}</div>
+          <h3>{{ group.title }}</h3>
+        </div>
+        <div class="skill-list">
+          @for (skill of group.skills; track skill) {
+            <span>{{ skill }}</span>
+          }
+        </div>
+      </article>
+    }
+  </div>
+</section>
