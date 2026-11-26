@@ -36,6 +36,17 @@ ng build
 
 This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
 
+## Deployment
+
+The `main` branch is deployed to GitHub Pages by the workflow in `.github/workflows/deploy.yml`.
+After pushing changes, check the repository's **Actions** tab for the deployment status. The
+site will be available at:
+
+<https://nandhukrishnanv2.github.io/nandhu-portfolio/>
+
+If Pages has not been enabled for the repository yet, open **Settings → Pages** and select
+**GitHub Actions** as the build and deployment source.
+
 ## Running unit tests
 
 To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:

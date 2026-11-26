@@ -13,7 +13,7 @@ export class Education {
     { degree: 'Higher Secondary Education – Computer Science', school: 'MGM NSS HSS, Lakkattoor', period: '2018 – 2020', score: 'Score: 74%', level: 'Secondary' },
   ];
   certificates = [
-    { title: 'Database Management Systems', issuer: 'NPTEL', image: '/images/certificates/nptel-logo.png' },
-    { title: 'React.js Fundamentals', issuer: 'Udemy', image: '/images/certificates/Udemy-Symbol.png' },
+    { title: 'Database Management Systems', issuer: 'NPTEL', image: 'images/certificates/nptel-logo.png' },
+    { title: 'React.js Fundamentals', issuer: 'Udemy', image: 'images/certificates/Udemy-Symbol.png' },
   ];
 }
